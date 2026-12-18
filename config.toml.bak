@@ -1,0 +1,14 @@
+[server]
+endpoint = "127.0.0.1:12369"
+
+[fetcher]
+concurrent_downloads = 2
+save_directory = "data"
+fetch_interval = 28800
+
+[patch]
+host = "patch.us.wizard101.com"
+port = "12500"
+
+[database]
+path = "aurorium.db"
